@@ -6,5 +6,6 @@
     - [DV4](DV4)
     - [DVMega](DVMega)
     - [HackRF](HackRF)
+    - [AMBE-Hardware](AMBE-Hardware)
 
 Dev-Group: https://de.groups.yahoo.com/neo/groups/FreeDMR/info
